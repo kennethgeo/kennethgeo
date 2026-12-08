@@ -1,23 +1,36 @@
-# Kenneth Calderón
+![Kenneth Calderón · Portfolio · Costa Rica](assets/profile/cover.svg)
 
-**Technical Operations · Application Support · Software Implementation**  
-Heredia, Costa Rica · English C1 · [LinkedIn](https://www.linkedin.com/in/kencalderon/)
-
-I'm a CAD Designer 5 at Align Technology and a Computer Engineering student at UNED. I have 8+ years in regulated medical-device operations, with hands-on experience supporting complex cases, coaching teammates, and improving workflows. In my software projects, I focus on getting applications into use and keeping them reliable through testing, documentation, and troubleshooting.
+**Technical operations · Application support · Software implementation**  
+Heredia, Costa Rica · [LinkedIn](https://www.linkedin.com/in/kencalderon/) · [Español ↓](#en-español)
 
 ## Selected projects
 
-| Project | What it shows |
-| --- | --- |
-| [PassK Events](https://passkcr.com/) | QR check-in and event operations, including staff workflows and reporting. |
-| [PassK Go](https://go.passkcr.com/) | QR menus and live service workflows for restaurants, with an operator panel and product demos. |
-| [Papelito](https://github.com/kennethgeo/papelito) | A Spanish-language PWA for gift exchanges, with private assignments and a documented Cloudflare deployment. |
-| [DroidDeck](https://github.com/kennethgeo/DroidDeck) | A Windows desktop tool for managing and diagnosing Android SDK emulators using Electron and Node.js. |
+<table>
+  <tr>
+    <td width="114"><img src="assets/profile/events.svg" alt="" width="96"></td>
+    <td><strong><a href="https://passkcr.com/">PassK Events</a></strong><br>Offline-capable QR check-in, staff workflows and event reporting.</td>
+  </tr>
+  <tr>
+    <td width="114"><img src="assets/profile/go.svg" alt="" width="96"></td>
+    <td><strong><a href="https://go.passkcr.com/">PassK Go</a></strong><br>QR menus and restaurant service workflows with a live operator dashboard.</td>
+  </tr>
+  <tr>
+    <td width="114"><img src="assets/profile/papelito.svg" alt="" width="96"></td>
+    <td><strong><a href="https://github.com/kennethgeo/papelito">Papelito</a></strong><br>A Spanish-language PWA for Secret Santa, with wish lists and private assignments.</td>
+  </tr>
+  <tr>
+    <td width="114"><img src="assets/profile/droiddeck.svg" alt="" width="96"></td>
+    <td><strong><a href="https://github.com/kennethgeo/DroidDeck">DroidDeck</a></strong><br>A Windows desktop client for managing and troubleshooting Android SDK emulators.</td>
+  </tr>
+</table>
 
-**Tools:** SQL/PostgreSQL, Supabase, REST APIs, JavaScript/TypeScript, React, Next.js, Python/FastAPI, GitHub Actions and automated testing.
+## About me
+
+I’m a CAD Designer 5 at Align Technology and a Computer Engineering student at UNED. I’ve spent 8+ years in medical-device operations, working through complex cases for customers across countries and helping teammates learn the tools. In my software projects, I write tests, document handoffs, and plan for what happens when a workflow fails.
+
+**Tools I use in my projects:** TypeScript, React, Next.js, PostgreSQL, Supabase, Python and GitHub Actions.  
+**Languages:** Spanish (native), English (C1), German (B1).
 
 ## En español
 
-Soy diseñador CAD en Align Technology y estudiante de Ingeniería Informática en la UNED. Combino experiencia en operaciones de dispositivos médicos, resolución de casos y capacitación con proyectos de software que se pueden probar y mantener. Me interesa especialmente el soporte de aplicaciones, la implementación de productos y la integración de datos.
-
-**Idiomas:** español nativo · inglés C1 · alemán B1.
+Soy diseñador CAD 5 en Align Technology y estudio Ingeniería Informática en la UNED. En Align atiendo casos complejos para clientes de distintos países y ayudo a capacitar a compañeros. En mis proyectos aplico esa misma experiencia: pruebo los flujos, documento cómo usarlos y busco formas de que sigan funcionando cuando algo falla.

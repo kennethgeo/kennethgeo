@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 352" width="1120" height="352" role="img" aria-labelledby="title desc">
+<title id="title">Kenneth Calderón, software portfolio</title>
+<desc id="desc">Portfolio cover in forest green with a topographic-inspired illustration and a mint signal line.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#101d1c"/><stop offset="1" stop-color="#18352e"/></linearGradient>
+ <clipPath id="frame"><rect x="1" y="1" width="1118" height="350" rx="27"/></clipPath>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" fill="none" stroke="#a3d8bf" stroke-opacity=".14"/></pattern>
+</defs>
+<rect x="1" y="1" width="1118" height="350" rx="27" fill="url(#bg)" stroke="#407263" stroke-width="2"/>
+<g clip-path="url(#frame)">
+ <path d="M615 0h505v352H615z" fill="url(#grid)"/>
+ <g fill="none" stroke="#75c7a0" stroke-width="1.5" opacity=".35">
+  <path d="M1180 10C1007 113 956-44 839 24S746 201 644 210s-91 49-89 142"/>
+  <path d="M1180 33C1008 136 951-22 842 46S763 214 660 229s-89 56-82 131"/>
+  <path d="M1180 57C1007 159 954 2 854 62S781 227 681 243s-96 50-79 127"/>
+  <path d="M1180 80C1012 186 955 27 865 84S799 244 698 259s-89 52-73 110"/>
+  <path d="M1180 105C1014 211 960 48 883 100S818 261 718 275s-82 49-71 94"/>
+  <path d="M1180 132C1013 239 974 71 894 120S832 279 736 293s-74 44-69 77"/>
+  <path d="M1180 158C1016 268 979 96 906 139S852 305 755 312s-68 33-69 61"/>
+  <path d="M1180 183C1020 292 986 120 918 160S867 324 778 331s-67 38-67 48"/>
+  <path d="M1180 207C1027 314 993 145 931 180S893 339 806 349"/>
+ </g>
+ <path d="M642 222h66l43-61h66l58-59h57l46 57h94" fill="none" stroke="#0d2020" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M642 222h66l43-61h66l58-59h57l46 57h94" fill="none" stroke="#a8f4c3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ <g fill="#16322b" stroke="#a8f4c3" stroke-width="3"><circle cx="642" cy="222" r="6"/><circle cx="751" cy="161" r="6"/><circle cx="875" cy="102" r="6"/><circle cx="1072" cy="159" r="6"/></g>
+ <path d="M58 293h500" stroke="#6b9f8c" stroke-opacity=".56"/>
+</g>
+<g font-family="ui-monospace, Menlo, Consolas, monospace">
+ <text x="58" y="74" fill="#a8f4c3" font-size="20" letter-spacing="3">PORTFOLIO  /  COSTA RICA</text>
+ <text x="58" y="320" fill="#a8c7b8" font-size="15" letter-spacing="1.8">APPLICATION SUPPORT  /  IMPLEMENTATION</text>
+</g>
+<g fill="#f4fbf5" font-family="system-ui, Segoe UI, sans-serif" font-size="78" font-weight="750" letter-spacing="-2.5"><text x="53" y="162">Kenneth</text><text x="53" y="244">Calderón</text></g>
+</svg>
