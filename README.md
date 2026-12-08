@@ -15,18 +15,16 @@ QR tickets, offline-capable check-in for event staff, and attendance reporting.
 **[PassK Go ↗](https://go.passkcr.com/)**  
 QR menus for guests and a live service dashboard for restaurant staff.
 
-## More projects
+## Project index
 
-<table>
-  <tr>
-    <td width="114"><img src="assets/profile/papelito.svg" alt="" width="96"></td>
-    <td><strong><a href="https://github.com/kennethgeo/papelito">Papelito ↗</a></strong><br>A Spanish-language Secret Santa app with wish lists and private assignments.</td>
-  </tr>
-  <tr>
-    <td width="114"><img src="assets/profile/droiddeck.svg" alt="" width="96"></td>
-    <td><strong><a href="https://github.com/kennethgeo/DroidDeck">DroidDeck ↗</a></strong><br>A Windows desktop client for managing and troubleshooting Android SDK emulators.</td>
-  </tr>
-</table>
+| Project | What I built |
+| :--- | :--- |
+| [Papelito](https://github.com/kennethgeo/papelito) | A Spanish-language Secret Santa app with wish lists and private assignments. |
+| [DroidDeck](https://github.com/kennethgeo/DroidDeck) | A Windows desktop client for Android SDK emulator management and diagnostics. |
+| Parqueo EV | A mobile web app for booking EV charging slots and checking charger availability. |
+| Tico Games | A football prediction app with league tables and automatic scoring from match results. |
+| Don Hilo | A photo-to-string-art tool that generates printable patterns. |
+| Coqueta en Ruta | A public site for a dog-walking service, with an inquiry form and an admin inbox. |
 
 ## About me
 

@@ -1,30 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 410" width="1120" height="410" role="img" aria-labelledby="title desc">
-<title id="title">PassK Events: From ticket to check-in</title>
-<desc id="desc">Illustrated workflow showing an event ticket, staff QR scan and entry confirmation. This is a diagram, not a product screenshot.</desc>
-<defs>
-<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#3e5f53" stroke-opacity=".25"/></pattern>
-<marker id="arrow" markerWidth="6" markerHeight="8" refX="5" refY="4" orient="auto"><path d="m1 1 4 3-4 3" fill="none" stroke="#8ed9b3" stroke-width="1.4"/></marker>
-<clipPath id="c"><rect x="1" y="1" width="1118" height="408" rx="27"/></clipPath>
-<g id="qr" fill="currentColor"><path fill-rule="evenodd" d="M0 0h20v20H0zm4 4v12h12V4zM40 0h20v20H40zm4 4v12h12V4zM0 40h20v20H0zm4 4v12h12V44z"/><path d="M7 7h6v6H7zm40 0h6v6h-6zM7 47h6v6H7zM25 0h5v15h-5zm5 10h5v10h-5zM20 25h15v5H20zm-15 0h10v10H5zm31 0h8v10h-8zM49 24h11v6H49zm0 12h6v12h-6zm6 12h5v12h-5zM27 36h6v6h-6zm8 7h8v8h-8zm-10 6h7v11h-7zm14 6h10v5H39z"/></g>
-</defs>
-<rect x="1" y="1" width="1118" height="408" rx="27" fill="#111d1a" stroke="#406151" stroke-width="2"/>
-<g clip-path="url(#c)"><path d="M0 98h1120v312H0z" fill="url(#grid)"/><path d="M42 95h1036" stroke="#355146"/></g>
-<g font-family="system-ui, Segoe UI, sans-serif" fill="#ebf8ee"><text x="44" y="68" font-size="38" font-weight="700">From ticket to check-in</text></g>
-<g fill="#a9eec5" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" letter-spacing="2"><text x="887" y="63">PASSK EVENTS</text></g>
-<g fill="none" stroke="#8ed9b3" stroke-width="2" opacity=".85"><path d="M321 222h91" marker-end="url(#arrow)"/><path d="M692 222h91" marker-end="url(#arrow)"/></g>
-<path d="M59 150h249v55a17 17 0 0 0 0 34v55H59v-55a17 17 0 0 0 0-34z" fill="#1d332a" stroke="#54836e" stroke-width="2"/>
-<path d="M208 155v134" stroke="#54836e" stroke-width="2" stroke-dasharray="5 7"/>
-<g fill="#def0e3"><rect x="86" y="189" width="94" height="11" rx="5"/><rect x="86" y="211" width="64" height="7" rx="3" opacity=".42"/><rect x="86" y="226" width="82" height="7" rx="3" opacity=".42"/><rect x="86" y="254" width="52" height="13" rx="6" opacity=".28"/></g>
-<use href="#qr" x="227" y="192" color="#a9eec5"/>
-<rect x="489" y="131" width="138" height="182" rx="19" fill="#1d332a" stroke="#54836e" stroke-width="2"/>
-<path d="M543 146h31" stroke="#54836e" stroke-width="4" stroke-linecap="round"/>
-<path d="M515 194v-14h14m59 0h14v14m0 50v14h-14m-59 0h-14v-14" fill="none" stroke="#a9eec5" stroke-width="3" stroke-linecap="round"/>
-<use href="#qr" x="528" y="189" color="#597a69"/>
-<path d="M511 221h95" stroke="#b4f7ce" stroke-width="3" stroke-linecap="round"/>
-<rect x="543" y="291" width="30" height="4" rx="2" fill="#54836e"/>
-<rect x="800" y="148" width="263" height="149" rx="17" fill="#1d332a" stroke="#54836e" stroke-width="2"/>
-<circle cx="851" cy="222" r="26" fill="#2d5a43"/>
-<path d="m840 222 8 8 15-17" stroke="#bbf7ce" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<g fill="#def0e3"><rect x="897" y="201" width="119" height="11" rx="5"/><rect x="897" y="225" width="92" height="7" rx="3" opacity=".42"/><rect x="897" y="241" width="104" height="7" rx="3" opacity=".42"/></g>
-<g fill="#b3dbc5" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" letter-spacing="1" text-anchor="middle"><text x="184" y="365">01  ISSUE</text><text x="558" y="365">02  SCAN</text><text x="932" y="365">03  CHECK IN</text></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 284" width="1120" height="284" role="img"><title>PassK Events check-in: ticket, QR scan, and entry confirmation</title><defs>
+<pattern id="panel-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#e8f5ec" stroke-opacity=".08"/></pattern><symbol id="pkqr" viewBox="0 0 84 84"><g fill="currentColor"><path fill-rule="evenodd" d="M0 0h28v28H0zm4 4v20h20V4zM56 0h28v28H56zm4 4v20h20V4zM0 56h28v28H0zm4 4v20h20V60z"/><path d="M8 8h12v12H8zm56 0h12v12H64zM8 64h12v12H8zM36 0h8v16h-8zm8 20h8v12h-8zM0 36h16v8H0zm20 4h12v8H20zm16-4h8v17h-8zm16 0h24v8H52zm20 16h12v12H72zM32 64h12v20H32zm16-12h12v12H48zm4 20h20v12H52zm12-14h8v14h-8zm12 14h8v12h-8z"/></g></symbol></defs><path d="M1 1h1118v282H1z" fill="#060a07" stroke="#3c5043" stroke-width="2"/>
+<path d="M2 57h1116v183H2z" fill="url(#panel-grid)"/>
+<path d="M0 56h1120M0 240h1120" stroke="#3c5043"/>
+<g fill="#e8f5ec" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" letter-spacing="2"><text x="33" y="36">PASSK EVENTS / ENTRY WORKFLOW</text><text x="1084" y="36" text-anchor="end" fill="#46f596">● CHECK-IN</text></g>
+<g stroke="#46f596" stroke-width="2" fill="none"><path d="M305 147h127m-8-7 8 7-8 7M682 147h127m-8-7 8 7-8 7"/></g>
+<g fill="#0a120d" stroke="#54685d" stroke-width="2"><path d="M51 91h240v42a14 14 0 0 0 0 28v42H51v-42a14 14 0 0 0 0-28z"/><rect x="509" y="77" width="101" height="142"/><rect x="825" y="91" width="244" height="112"/></g>
+<path d="M198 94v106" stroke="#728278" stroke-dasharray="5 6"/>
+<path d="M78 121h89m-89 19h72m-72 11h48m-48 28h50" stroke="#8da196" stroke-width="5"/>
+<use href="#pkqr" x="211" y="117" width="60" height="60" color="#46f596"/>
+<use href="#pkqr" x="538" y="123" width="43" height="43" color="#8da196"/>
+<path d="M528 132v-17h17m30 0h17v17m0 27v17h-17m-30 0h-17v-17M516 145h87" fill="none" stroke="#46f596" stroke-width="2"/>
+<rect x="850" y="127" width="39" height="39" fill="#46f596"/><path d="m859 145 7 7 14-15" fill="none" stroke="#060a07" stroke-width="4"/>
+<path d="M908 135h137m-137 15h111m-111 13h67" stroke="#8da196" stroke-width="5"/>
+<g fill="#e8f5ec" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" letter-spacing="2" text-anchor="middle"><text x="170" y="269">01 / TICKET</text><text x="559" y="269">02 / SCAN</text><text x="946" y="269">03 / ENTRY</text></g></svg>
