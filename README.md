@@ -1,4 +1,4 @@
-![Kenneth Calderón · Software portfolio · Costa Rica](assets/profile/cover.svg)
+![Kenneth Calderón · Software portfolio · Costa Rica](assets/profile/passk-cover.svg)
 
 **Technical operations · Application support · Software implementation**  
 Heredia, Costa Rica · [LinkedIn](https://www.linkedin.com/in/kencalderon/) · [Español](#en-español)
@@ -7,7 +7,7 @@ Heredia, Costa Rica · [LinkedIn](https://www.linkedin.com/in/kencalderon/) · [
 
 I built PassK around two moments when software has to keep up with people: a line at an event entrance and a restaurant in the middle of service.
 
-![PassK Events workflow: issue a ticket, scan its QR code, confirm check-in](assets/profile/passk-flow.svg)
+![PassK Events workflow: issue a ticket, scan its QR code, confirm check-in](assets/profile/passk-entry.svg)
 
 **[PassK Events ↗](https://passkcr.com/)**  
 QR tickets, offline-capable check-in for event staff, and attendance reporting.
